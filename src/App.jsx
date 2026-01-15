@@ -1,10 +1,14 @@
 import React from 'react'
 import Hero from './Components/Hero'
+import About from './Components/About'
+import Navbar from './Components/Navbar'
 
 const App = () => {
   return (
-    <div className='relative overflow-x-hidden min-h-screen w-full'>
+    <div className='relative min-h-screen w-full'>
+      <Navbar />
       <Hero />
+      <About />
     </div>
   )
 }

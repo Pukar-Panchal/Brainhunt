@@ -1,7 +1,6 @@
 import React from "react";
 
 const Button = ({ id, title, leftIcon, containerClass }) => {
-    console.log({title})
   return (
     <button
       id={id}
