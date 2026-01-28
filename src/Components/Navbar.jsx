@@ -41,7 +41,9 @@ const Navbar = () => {
         setIsNavbarVisible(true);
         navContainerRef.current.classList.add("black-back-ground");
     }    
-    setLastScrollY(currentScrollY)
+    return () => {
+      setLastScrollY(currentScrollY);
+    }
   }, [currentScrollY, lastScrollY])
 
   useEffect(() => {

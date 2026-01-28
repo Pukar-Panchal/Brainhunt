@@ -30,8 +30,8 @@ const About = () => {
   }, []);
 
   return (
-    <div ref={containerRef} id="about" className="h-screen w-screen">
-      <div className="relative mb-8 mt-36 flex flex-col items-center gap-5">
+    <div ref={containerRef} id="about" className="">
+      <div className="relative mt-10 flex flex-col items-center gap-5">
 
         <AnimatedTitle title="Disc<b>0</b>ver w<b>0</b>rld's largest shared adventure" conatinerClass="mt-5 !text-black text-center"/>
 
@@ -49,10 +49,10 @@ const About = () => {
           </div>
         </div>
 
-        <div className="absolute -bottom-32 left-1/2 w-full max-w-96 -translate-x-1/2 text-center font-circular-web text-lg md:max-w-136">
-          <p>The game of the games begins-your life now an epic MMORPG</p>
-          <p>Zentry unites every player countless games and platforms</p>
-        </div>
+      {/* <div className="absolute -bottom-32 left-1/2 w-full max-w-96 -translate-x-1/2 text-center font-circular-web text-lg md:max-w-136">
+        <p>The game of the games begins-your life now an epic MMORPG</p>
+        <p>Zentry unites every player countless games and platforms</p>
+      </div> */}
 
       </div>
     </div>
